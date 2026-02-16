@@ -1,0 +1,7 @@
+num1=int(input("Enter First number:"))
+num2=int(input("Enter Second number:"))
+print(f"The sum of {num1} and {num2} is {num1+num2}")
+print(f"The product of {num1} and {num2} is {num1*num2}")
+print(f"The difference between { num1} and {num2} is {num1-num2}")
+print(f"the quatient of {num1} divided by {num2} is {num1/num2}")
+print(f"the modulus of {num1} and {num2} is {num1%num2}")
